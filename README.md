@@ -28,6 +28,14 @@
 
 ---
 
+## 🖼️ 产品海报
+
+<div align="center">
+<img src="docs/images/poster.jpg" width="420" alt="漫时光 Momentime 产品海报" />
+</div>
+
+---
+
 ## 🎯 我们解决什么问题
 
 | 用户痛点 | 漫时光的解法 |
